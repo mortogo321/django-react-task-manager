@@ -15,7 +15,7 @@ a state machine.
 - **Database** — PostgreSQL 17
 - **Cache** — Redis 8
 - **Runtime** — Multi-stage Docker (Python 3.13 slim, nginx 1.29), gunicorn (tini), nginx
-- **CI/CD** — GitHub Actions: `quality → test → build` (+ disabled `deploy`: no target); Dependabot weekly
+- **CI/CD** — GitHub Actions: `quality → test → build` (+ disabled `deploy`: no target)
 
 ## Quick start (dev)
 
